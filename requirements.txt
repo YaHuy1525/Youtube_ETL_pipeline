@@ -1,0 +1,14 @@
+dotenv
+requests
+pandas
+numpy
+scikit-learn
+matplotlib
+google-api-python-client
+datetime
+configparser
+nltk
+langdetect
+textblob
+prettytable
+tabulate
